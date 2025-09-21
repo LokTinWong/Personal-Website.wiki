@@ -1,1 +1,1 @@
-Lok Tin's personal website. The personal website of Lok Tin.
+Lok Tin's personal website, focused on introducing his interests and hobbies.
