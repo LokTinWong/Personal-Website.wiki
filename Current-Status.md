@@ -1,8 +1,8 @@
-Completion percentage: **70%** (last updated on 2025-9-14)
+Completion percentage: **80%** (last updated on 2026-01-13)
 
 ### To-Do List
 
-`java.html` and `old-songs.html` have yet to be crafted.
+~~`java.html` and~~ `old-songs.html` have yet to be crafted.
 
 ~~Lacking an image of Lok Tin Wong in `index.html`.~~
 
